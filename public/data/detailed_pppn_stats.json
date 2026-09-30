@@ -1,0 +1,68 @@
+{
+  "total_points": 713,
+  "total_capacity": {
+    "beds": 534706,
+    "seats": 2114517
+  },
+  "by_category": {
+    "ЦОНы и Акиматы": {
+      "count": 20,
+      "beds": 16250,
+      "seats": 65035
+    },
+    "Учебные учреждения": {
+      "count": 554,
+      "beds": 411504,
+      "seats": 1621515
+    },
+    "Стадионы": {
+      "count": 4,
+      "beds": 9908,
+      "seats": 39639
+    },
+    "Мечети и Церкви": {
+      "count": 14,
+      "beds": 1709,
+      "seats": 6856
+    },
+    "Метро": {
+      "count": 11,
+      "beds": 0,
+      "seats": 0
+    },
+    "Вокзалы": {
+      "count": 4,
+      "beds": 3114,
+      "seats": 12462
+    },
+    "NaN": {
+      "count": 0,
+      "beds": 0,
+      "seats": 0
+    }
+  },
+  "by_district": {
+    "Алматы": {
+      "count": 713,
+      "beds": 534706,
+      "seats": 2114517
+    }
+  },
+  "risk_zone_coverage": {
+    "partial_collapse": {
+      "green": 623,
+      "orange": 67,
+      "unknown": 23
+    },
+    "strong_collapse": {
+      "orange": 402,
+      "green": 203,
+      "red": 85,
+      "unknown": 23
+    },
+    "mudflow_risk": {
+      "safe": 590,
+      "dangerous": 123
+    }
+  }
+}

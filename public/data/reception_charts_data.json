@@ -1,0 +1,103 @@
+{
+  "existing_vs_recommended_strong_chart": {
+    "title": "Существующие vs Рекомендуемые по зонам сильного обрушения",
+    "data": [
+      {
+        "name": "Зеленая зона",
+        "existing_seats": 367771,
+        "recommended_seats": 334749,
+        "existing_beds": 93826,
+        "recommended_beds": 83651,
+        "color": "#22c55e"
+      },
+      {
+        "name": "Оранжевая зона",
+        "existing_seats": 683939,
+        "recommended_seats": 502310,
+        "existing_beds": 175321,
+        "recommended_beds": 125503,
+        "color": "#f59e0b"
+      },
+      {
+        "name": "Красная зона",
+        "existing_seats": 134952,
+        "recommended_seats": 56753,
+        "existing_beds": 33726,
+        "recommended_beds": 14173,
+        "color": "#ef4444"
+      },
+      {
+        "name": "Неизвестно",
+        "existing_seats": 8299,
+        "recommended_seats": 25744,
+        "existing_beds": 2074,
+        "recommended_beds": 6432,
+        "color": "#6b7280"
+      }
+    ]
+  },
+  "existing_vs_recommended_partial_chart": {
+    "title": "Существующие vs Рекомендуемые по зонам частичного обрушения",
+    "data": [
+      {
+        "name": "Зеленая зона",
+        "existing_seats": 1100868,
+        "recommended_seats": 852265,
+        "existing_beds": 281434,
+        "recommended_beds": 212950,
+        "color": "#22c55e"
+      },
+      {
+        "name": "Оранжевая зона",
+        "existing_seats": 85794,
+        "recommended_seats": 41547,
+        "existing_beds": 21439,
+        "recommended_beds": 10377,
+        "color": "#f59e0b"
+      },
+      {
+        "name": "Неизвестно",
+        "existing_seats": 8299,
+        "recommended_seats": 25744,
+        "existing_beds": 2074,
+        "recommended_beds": 6432,
+        "color": "#6b7280"
+      }
+    ]
+  },
+  "risk_zones_count_chart": {
+    "title": "Количество ПППН по зонам риска",
+    "data": [
+      {
+        "name": "Безопасные (сильное)",
+        "existing": 102,
+        "recommended": 101,
+        "color": "#22c55e"
+      },
+      {
+        "name": "Предупреждение (сильное)",
+        "existing": 198,
+        "recommended": 204,
+        "color": "#f59e0b"
+      },
+      {
+        "name": "Опасные (сильное)",
+        "existing": 49,
+        "recommended": 36,
+        "color": "#ef4444"
+      },
+      {
+        "name": "Безопасные (частичное)",
+        "existing": 310,
+        "recommended": 313,
+        "color": "#22c55e"
+      },
+      {
+        "name": "Предупреждение (частичное)",
+        "existing": 39,
+        "recommended": 28,
+        "color": "#f59e0b"
+      }
+    ]
+  }
+}

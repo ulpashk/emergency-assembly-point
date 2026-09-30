@@ -1,0 +1,22 @@
+{
+  "existing_safe": {
+    "seats": 955185,
+    "beds": 240629,
+    "count": 291
+  },
+  "existing_threat": {
+    "seats": 239776,
+    "beds": 64318,
+    "count": 63
+  },
+  "recommended_safe": {
+    "seats": 755145,
+    "beds": 188677,
+    "count": 299
+  },
+  "recommended_threat": {
+    "seats": 164411,
+    "beds": 41082,
+    "count": 60
+  }
+}

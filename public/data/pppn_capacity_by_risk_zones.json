@@ -1,0 +1,94 @@
+{
+  "partial_collapse": {
+    "all_pppn": {
+      "green_zones": {
+        "pppn_count": 623,
+        "seats": 1953133,
+        "beds": 494384
+      },
+      "orange_zones": {
+        "pppn_count": 67,
+        "seats": 127341,
+        "beds": 31816
+      },
+      "red_zones": {
+        "pppn_count": 0,
+        "seats": 0,
+        "beds": 0
+      },
+      "unknown_zones": {
+        "pppn_count": 23,
+        "seats": 34043,
+        "beds": 8506
+      }
+    },
+    "existing_pppn": {
+      "green_zones": {
+        "pppn_count": 310,
+        "seats": 1100868,
+        "beds": 281434
+      },
+      "orange_zones": {
+        "pppn_count": 39,
+        "seats": 85794,
+        "beds": 21439
+      },
+      "red_zones": {
+        "pppn_count": 0,
+        "seats": 0,
+        "beds": 0
+      },
+      "unknown_zones": {
+        "pppn_count": 5,
+        "seats": 8299,
+        "beds": 2074
+      }
+    }
+  },
+  "strong_collapse": {
+    "all_pppn": {
+      "green_zones": {
+        "pppn_count": 203,
+        "seats": 702520,
+        "beds": 177477
+      },
+      "orange_zones": {
+        "pppn_count": 402,
+        "seats": 1186249,
+        "beds": 300824
+      },
+      "red_zones": {
+        "pppn_count": 85,
+        "seats": 191705,
+        "beds": 47899
+      },
+      "unknown_zones": {
+        "pppn_count": 23,
+        "seats": 34043,
+        "beds": 8506
+      }
+    },
+    "existing_pppn": {
+      "green_zones": {
+        "pppn_count": 102,
+        "seats": 367771,
+        "beds": 93826
+      },
+      "orange_zones": {
+        "pppn_count": 198,
+        "seats": 683939,
+        "beds": 175321
+      },
+      "red_zones": {
+        "pppn_count": 49,
+        "seats": 134952,
+        "beds": 33726
+      },
+      "unknown_zones": {
+        "pppn_count": 5,
+        "seats": 8299,
+        "beds": 2074
+      }
+    }
+  }
+}

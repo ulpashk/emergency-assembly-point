@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "title": "ПППН под угрозой селевых потоков (точный анализ)",
+    "description": "ПППН находящиеся в радиусе 200м от селевых потоков",
+    "threat_radius_m": 200,
+    "total_ppn": 713,
+    "threatened_ppn": 260,
+    "safe_ppn": 453,
+    "threat_percentage": 36.5,
+    "existing_threatened": 135,
+    "existing_safe": 219,
+    "recommended_threatened": 125,
+    "recommended_safe": 234,
+    "calculation_method": "exact_javascript_reproduction",
+    "source_algorithm": "BasicMap.jsx calculateMinDistanceToSelFlows",
+    "generated": "2025-09-23T12:00:00.000Z"
+  },
+  "stats": {
+    "selFlowsCapacity": {
+      "existing_safe": { "count": 219 },
+      "existing_threat": { "count": 135 },
+      "recommended_safe": { "count": 234 },
+      "recommended_threat": { "count": 125 }
+    }
+  },
+  "features": []
+}

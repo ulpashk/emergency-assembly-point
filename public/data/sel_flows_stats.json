@@ -1,0 +1,12 @@
+{
+  "total": 120,
+  "atRisk": 250,
+  "safe": 605,
+  "existingAtRisk": 148,
+  "existingSafe": 333,
+  "recommendedAtRisk": 102,
+  "recommendedSafe": 272,
+  "totalPppn": 855,
+  "existingPppn": 481,
+  "recommendedPppn": 374
+}

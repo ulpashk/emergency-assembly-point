@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Тестовый буфер",
+        "buffer_distance": 100
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.9,
+              43.2
+            ],
+            [
+              76.95,
+              43.2
+            ],
+            [
+              76.95,
+              43.25
+            ],
+            [
+              76.9,
+              43.25
+            ],
+            [
+              76.9,
+              43.2
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

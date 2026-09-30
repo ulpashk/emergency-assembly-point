@@ -1,0 +1,57 @@
+{
+  "Категория 1": {
+    "count": 250,
+    "types": {
+      "Учебные учреждения": 248,
+      "Банки и магазины": 2
+    },
+    "total_seats": 671786,
+    "total_beds": 167848,
+    "avg_seats": 2687.1,
+    "avg_beds": 671.4,
+    "avg_floors": 2.5,
+    "max_floors": 10,
+    "total_area": 381000,
+    "avg_area": 1524,
+    "seismic_passed": 250,
+    "public_objects": 250
+  },
+  "Категория 2": {
+    "count": 49,
+    "types": {
+      "Учебные учреждения": 38,
+      "Банки и магазины": 11
+    },
+    "total_seats": 111509,
+    "total_beds": 27863,
+    "avg_seats": 2276.7,
+    "avg_beds": 568.6,
+    "avg_floors": 2.8,
+    "max_floors": 9,
+    "total_area": 67032,
+    "avg_area": 1368,
+    "seismic_passed": 49,
+    "public_objects": 0
+  },
+  "Категория 3": {
+    "count": 60,
+    "types": {
+      "ЦОНы и Акиматы": 20,
+      "Учебные учреждения": 20,
+      "Мечети": 11,
+      "Стадионы": 4,
+      "Церкви": 4,
+      "Банки и магазины": 1
+    },
+    "total_seats": 136261,
+    "total_beds": 34048,
+    "avg_seats": 2271.0,
+    "avg_beds": 567.5,
+    "avg_floors": 3.1,
+    "max_floors": 9,
+    "total_area": 150480,
+    "avg_area": 2508,
+    "seismic_passed": 14,
+    "public_objects": 41
+  }
+}

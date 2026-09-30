@@ -1,0 +1,13 @@
+{
+  "total_flows": 120,
+  "total_pppn": 713,
+  "existing_pppn": 248,
+  "recommended_pppn": 465,
+  "total_capacity": 2649223,
+  "total_beds": 534706,
+  "total_seats": 2114517,
+  "existing_safe": 173,
+  "existing_at_risk": 75,
+  "recommended_safe": 326,
+  "recommended_at_risk": 139
+}

@@ -1,0 +1,1198 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "title": "ПППН под угрозой селевых потоков",
+    "description": "ПППН находящиеся в радиусе 150м от селевых потоков",
+    "threat_radius_m": 150,
+    "total_ppn": 713,
+    "threatened_ppn": 74,
+    "threat_percentage": 10.4,
+    "generated": "2025-09-22T16:43:39.796384"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 410481,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 61.1,
+        "threat_level": "средний"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.96110126580372,
+          43.23473330882847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 403998,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 131.1,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.79009072203034,
+          43.19908652904437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 403745,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 143.9,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.87023583225454,
+          43.17005714276689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 409622,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 100.2,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9108390484031,
+          43.24709062447435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 63053,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 85.2,
+        "threat_level": "средний"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.90930329010044,
+          43.24832200973872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 403077,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 131.4,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.93423207127049,
+          43.30014774333215
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 410219,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 144.5,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9637194383317,
+          43.2259692864198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 402865,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 82.7,
+        "threat_level": "средний"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.90670011728457,
+          43.20929395597169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 403011,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 104.4,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.93810250424258,
+          43.26029107152267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 406085,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 34.7,
+        "threat_level": "высокий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.94141038544812,
+          43.26311518984219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9182,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 98.2,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.94777710376005,
+          43.24448152197085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 403080,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 114.2,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.92312445026415,
+          43.35577545614873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 106161,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 148.3,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.95341071489587,
+          43.24804829830346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 410548,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 112.2,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.95453693962132,
+          43.23553284213713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 242999,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 129.9,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.97510298380202,
+          43.28235436105614
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 186941,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 126.3,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.87144291940474,
+          43.20752817178987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 409460,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 136.4,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.95620753881724,
+          43.35050805871884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 405181,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 133.2,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.91729420388425,
+          43.22730570472349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7218,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 103.7,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9104190192942,
+          43.23103666416054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 137750,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 99.7,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.88808827763371,
+          43.20107878053858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 403990,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 107.7,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.93239407855386,
+          43.23578989434112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7038,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 145.1,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.93551203097653,
+          43.23111540650222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 409576,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 93.1,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.87791046372804,
+          43.19954112818972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 408126,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 119.1,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.89195701765237,
+          43.21408954290375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 403004,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 105.9,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.87914394213607,
+          43.25621315364391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 412143,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 63.2,
+        "threat_level": "средний"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.89919653212192,
+          43.18835356919482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 409970,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 38.1,
+        "threat_level": "высокий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.88602243850897,
+          43.25198034117416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 403030,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 98.6,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.88146570958158,
+          43.25299613358443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 410385,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 97.6,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.96848633385524,
+          43.21722303980157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 83223,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 125.1,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.93765187816717,
+          43.29170933080896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 176531,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 78.6,
+        "threat_level": "средний"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.93364023270766,
+          43.21732159242934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 402879,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 82.8,
+        "threat_level": "средний"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.95649235108122,
+          43.27084853037809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 141304,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 97.6,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.900129269309,
+          43.2426578675409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 141485,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 102.5,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.90918634959091,
+          43.24959975295001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 405448,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 112.1,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.94609603181163,
+          43.22112570127801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 406618,
+        "building_name": "Театр имени Мухтара Ауэзова",
+        "distance_to_mudflow_m": 41.5,
+        "threat_level": "высокий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.915868,
+          43.240316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093248,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 89.1,
+        "threat_level": "средний"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.90069058326084,
+          43.24198527165353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093342,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 121.9,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.833012,
+          43.237321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093519,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 84.6,
+        "threat_level": "средний"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.947908,
+          43.247999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093665,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 116.7,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.92384940203868,
+          43.356252028772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093247,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 39.5,
+        "threat_level": "высокий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.900071,
+          43.241966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093252,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 136.8,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.87852120663678,
+          43.25616070657736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093285,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 99.0,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.892024,
+          43.242414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093299,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 125.9,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.926652,
+          43.241461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093302,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 120.6,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.904943,
+          43.241115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093312,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 92.7,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.93535536458445,
+          43.25379686860162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093313,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 105.6,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.944522,
+          43.252208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093322,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 123.0,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.921095,
+          43.242583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093350,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 111.9,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.85192605013032,
+          43.22627086672318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093428,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 114.2,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.886184,
+          43.213806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093437,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 89.5,
+        "threat_level": "средний"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.91869415945106,
+          43.22317373494724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093462,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 141.9,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.917931,
+          43.227096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093463,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 99.2,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.88189654822236,
+          43.22926708606678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093502,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 140.6,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.902397,
+          43.310963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093516,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 99.4,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.95896885003846,
+          43.26230193384583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093525,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 66.0,
+        "threat_level": "средний"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.972383,
+          43.208594
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093536,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 105.8,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.96189222778992,
+          43.25274417991595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093539,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 103.3,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.953352,
+          43.221148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093541,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 66.8,
+        "threat_level": "средний"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.959561,
+          43.253022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093556,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 45.2,
+        "threat_level": "средний"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8691870595244,
+          43.1708618085238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093583,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 55.4,
+        "threat_level": "средний"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9312183610648,
+          43.30077819294061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093615,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 137.4,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.88992753301612,
+          43.24367701812094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093622,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 132.4,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.939639,
+          43.256926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093626,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 104.5,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.93423663388026,
+          43.25307880597324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093636,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 55.1,
+        "threat_level": "средний"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.83498483878013,
+          43.23763693176362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093643,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 126.8,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.880514,
+          43.217705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093649,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 60.8,
+        "threat_level": "средний"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.89901538009586,
+          43.22153150639129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093653,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 146.8,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.91786241623909,
+          43.20526412674833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093658,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 93.1,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.910671,
+          43.232783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093672,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 96.8,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.95960866050696,
+          43.25225978260718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093675,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 120.8,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.96492258776237,
+          43.23274909238187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093680,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 101.1,
+        "threat_level": "низкий"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.01026070490889,
+          43.18447797679269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093688,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 62.3,
+        "threat_level": "средний"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.832412,
+          43.190035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1093701,
+        "building_name": NaN,
+        "distance_to_mudflow_m": 82.9,
+        "threat_level": "средний"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.95356883791179,
+          43.32902525979096
+        ]
+      }
+    }
+  ]
+}
