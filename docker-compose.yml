@@ -1,0 +1,15 @@
+services:
+  emergency-assembly-point-new:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: emergency-assembly-point-new
+
+    ports:
+      - "8085:80"
+
+    restart: unless-stopped
+
+    environment:
+      TZ: Asia/Almaty
